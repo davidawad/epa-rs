@@ -1,0 +1,4 @@
+{"features": [
+  {"attributes": {"Site_Name": "FAR SITE", "Site_EPA_ID": "XX0000000002", "Status": "Final NPL", "City": "Elsewhere", "State": "TX", "Latitude": 29.93, "Longitude": -95.30}},
+  {"attributes": {"Site_Name": "NEAR SITE", "Site_EPA_ID": "XX0000000001", "Status": "Deleted NPL", "City": "Somewhere", "State": "TX", "Latitude": 29.77, "Longitude": -95.37}}
+]}
